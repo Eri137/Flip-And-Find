@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flip & Find</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+
+  <div class="app">
+    <h1>Flip & Find</h1>
+
+    <div class="difficulty" id="difficulty">
+      <button class="diff-btn active" data-difficulty="easy">Easy (4x4)</button>
+      <button class="diff-btn" data-difficulty="medium">Medium (6x6)</button>
+      <button class="diff-btn" data-difficulty="hard">Hard (8x8)</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-label">Moves</span>
+        <span id="moves">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Time</span>
+        <span id="timer">0s</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Best</span>
+        <span id="best">--</span>
+      </div>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <button id="restart">Restart</button>
+
+    <div class="win-overlay" id="winOverlay">
+      <div class="win-box">
+        <h2>You matched them all! 🎉</h2>
+        <p id="winStats"></p>
+        <button id="playAgain">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
