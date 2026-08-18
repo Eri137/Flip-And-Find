@@ -1,4 +1,4 @@
-🔗 **[Play Flip & Find](https://eri137.github.io/Flip-and-Find/)**
+🔗 **[Play Flip & Find](https://eri137.github.io/Flip-And-Find/)**
 
 ## 🧠 About
 
