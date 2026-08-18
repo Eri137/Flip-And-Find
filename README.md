@@ -1,3 +1,5 @@
+🔗 **[Play Flip & Find](https://eri137.github.io/Flip-and-Find/)**
+
 ## 🧠 About
 
 Flip & Find is a small memory-matching card game built with plain HTML, CSS, and JavaScript — no frameworks, no build tools.
